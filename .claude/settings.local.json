@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"from src.agent import agent; print\\('Agent loaded:', type\\(agent\\).__name__\\); print\\('Graph nodes:', list\\(agent.get_graph\\(\\).nodes.keys\\(\\)\\)[:10]\\)\")",
+      "Bash(pip list *)",
+      "Bash(python -c \"import langgraph; print\\(langgraph.__version__\\)\")",
+      "Bash(where python *)",
+      "Bash(python -c \"import sys; print\\(sys.executable\\)\")",
+      "Bash(D:\\\\anaconda3\\\\envs\\\\agent_py311\\\\python.exe -c \"from langchain.agents import create_agent; help\\(create_agent\\)\")"
+    ]
+  }
+}
