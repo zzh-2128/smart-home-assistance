@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+data/
+.idea/
+.claude/
+.langgraph_api/
+*.egg-info/
