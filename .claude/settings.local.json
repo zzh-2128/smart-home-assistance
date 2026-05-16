@@ -34,7 +34,10 @@
       "Bash(rm -f \"E:\\\\项目\\\\home-assistance-helper\\\\data\\\\conversation.db\")",
       "Bash(rmdir \"E:\\\\项目\\\\home-assistance-helper\\\\data\")",
       "Bash(pkill -f langgraph)",
-      "Bash(\"D:/anaconda3/envs/agent_py311/Scripts/langgraph.exe\" dev *)"
+      "Bash(\"D:/anaconda3/envs/agent_py311/Scripts/langgraph.exe\" dev *)",
+      "Bash(pkill -f \"python.*app.py\")",
+      "Bash(curl -s http://127.0.0.1:7861)",
+      "Bash(pkill -f python)"
     ]
   }
 }
