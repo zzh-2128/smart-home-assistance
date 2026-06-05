@@ -12,6 +12,7 @@ LLM agent 通过 ALL_TOOLS 列表获取所有可用工具。
 
 from src.tools.base_tool import BaseToolDefinition, ToolParameter, ToolSchema
 from src.tools.home_control_tool import control_light, get_device_status, set_temperature
+from src.tools.knowledge_base import search_faq
 from src.tools.music_tool import pause_music, play_music, resume_music
 from src.tools.tool_demo1 import get_current_time
 
@@ -23,6 +24,7 @@ ALL_TOOLS = [
     control_light,
     set_temperature,
     get_device_status,
+    search_faq,
 ]
 
 __all__ = [

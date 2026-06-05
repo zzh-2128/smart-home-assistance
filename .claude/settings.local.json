@@ -37,7 +37,12 @@
       "Bash(\"D:/anaconda3/envs/agent_py311/Scripts/langgraph.exe\" dev *)",
       "Bash(pkill -f \"python.*app.py\")",
       "Bash(curl -s http://127.0.0.1:7861)",
-      "Bash(pkill -f python)"
+      "Bash(pkill -f python)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git push *)",
+      "Bash(taskkill /F /IM pythonw.exe)",
+      "Bash(taskkill /F /IM python.exe)"
     ]
   }
 }
