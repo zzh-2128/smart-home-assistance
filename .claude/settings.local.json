@@ -52,7 +52,8 @@
       "Bash(/d/anaconda3/envs/agent_py311/python.exe *)",
       "Bash(curl *)",
       "Bash(git commit -m 'fix: add LangGraph CLI to dev dependencies *)",
-      "Bash(git commit *)"
+      "Bash(git commit *)",
+      "Bash(PYTHONIOENCODING=utf-8 /d/anaconda3/envs/agent_py311/python.exe *)"
     ]
   }
 }

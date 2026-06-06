@@ -14,6 +14,7 @@ from src.tools.base_tool import BaseToolDefinition, ToolParameter, ToolSchema
 from src.tools.home_control_tool import control_light, get_device_status, set_temperature
 from src.tools.knowledge_base import search_faq
 from src.tools.music_tool import pause_music, play_music, resume_music
+from src.tools.smart_home_rag import search_smart_home_knowledge
 from src.tools.tool_demo1 import get_current_time
 
 ALL_TOOLS = [
@@ -25,6 +26,7 @@ ALL_TOOLS = [
     set_temperature,
     get_device_status,
     search_faq,
+    search_smart_home_knowledge,
 ]
 
 __all__ = [
@@ -39,4 +41,6 @@ __all__ = [
     "control_light",
     "set_temperature",
     "get_device_status",
+    "search_faq",
+    "search_smart_home_knowledge",
 ]

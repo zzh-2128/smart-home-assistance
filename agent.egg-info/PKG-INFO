@@ -11,7 +11,9 @@ Requires-Dist: langchain>=0.3.0
 Requires-Dist: langchain-community>=0.3.0
 Requires-Dist: langchain-openai>=0.2.0
 Requires-Dist: langchain-core>=0.3.0
+Requires-Dist: numpy>=1.26.0
 Requires-Dist: python-dotenv>=1.0.1
+Requires-Dist: requests>=2.31.0
 Provides-Extra: dev
 Requires-Dist: anyio>=4.7.0; extra == "dev"
 Requires-Dist: langgraph-cli[inmem]>=0.4.14; extra == "dev"
