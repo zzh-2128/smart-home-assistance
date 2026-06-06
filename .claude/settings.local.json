@@ -42,7 +42,17 @@
       "Bash(git commit -m ' *)",
       "Bash(git push *)",
       "Bash(taskkill /F /IM pythonw.exe)",
-      "Bash(taskkill /F /IM python.exe)"
+      "Bash(taskkill /F /IM python.exe)",
+      "Skill(run)",
+      "Bash(timeout 25s langgraph dev *)",
+      "Bash(python *)",
+      "Bash(apply_patch *)",
+      "Bash(conda env *)",
+      "Bash(conda run *)",
+      "Bash(/d/anaconda3/envs/agent_py311/python.exe *)",
+      "Bash(curl *)",
+      "Bash(git commit -m 'fix: add LangGraph CLI to dev dependencies *)",
+      "Bash(git commit *)"
     ]
   }
 }
